@@ -1,0 +1,15 @@
+{
+  "name": "wire-meet-lab",
+  "version": "1.0.0",
+  "description": "Where two lamp wires meet",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@turf/helpers": "7.5.1",
+    "robust-predicates": "2.0.4",
+    "tinyqueue": "2.0.3"
+  }
+}
